@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Intel Corporation
 # SPDX-License-Identifier: Apache-2.0
 
-# Ubuntu with the Intel GPU driver stack for the jobs on the BMG runner.
+# Ubuntu with the Intel GPU driver stack for the jobs on the GPU runner.
 # Built and published by .github/workflows/rebuild_docker_images.yml.
 
 FROM registry.hub.docker.com/library/ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
