@@ -5,6 +5,20 @@ SPDX-License-Identifier: Apache-2.0
 
 # Changelog
 
+## 0.5.2
+
+<!-- Draft: curate these entries before merging; see RELEASE_STEPS.md. -->
+
+**Features**:
+- perf(tweak): try cut depths up to 2 by default (#179)
+- feat(openvino): reuse a decomposed IR of the same version (#174)
+
+**Fixes**:
+- fix(task): warm up each batch size before profiling (#180)
+- fix(deps): require non-forking OpenVINO telemetry (#172)
+- fix(tune): tip x.detach() only for the autograd deepcopy error (#157)
+- fix(openvino): build modules that return an input or one tensor twice (#160)
+
 ## 0.5.1
 
 **Features**:
